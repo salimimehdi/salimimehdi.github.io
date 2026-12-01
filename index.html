@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehdi Salimi</title>
+<meta name="description" content="Mehdi Salimi — Faculty Member, Mathematics Department, Kwantlen Polytechnic University (KPU). Academic CV, publications and talks.">
+<meta name="color-scheme" content="light dark">
+<style>
+:root {
+  --bg: #fbfaf7; --surface: #ffffff; --text: #22252a; --muted: #5d6470;
+  --line: #e3e0d8; --accent: #1d4e89; --accent-soft: #e8eef6;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171b; --surface: #1c1f24; --text: #e4e6ea; --muted: #9aa2ae;
+    --line: #2c3037; --accent: #8db8ee; --accent-soft: #222c3a;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 var(--serif);
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.wrap { max-width: 54rem; margin: 0 auto; padding: 0 1.25rem; }
+
+header.hero { padding: 3.5rem 0 2rem; }
+header.hero h1 { font-size: 2.6rem; line-height: 1.15; margin: 0 0 .5rem; letter-spacing: -.01em; }
+.role { margin: 0 0 1rem; font-size: 1.1rem; color: var(--muted); }
+.emails, .profiles { font-family: var(--sans); font-size: .9rem; margin: .4rem 0; }
+.emails { color: var(--muted); }
+.emails span { white-space: nowrap; }
+.emails .sep { margin: 0 .25rem; }
+.profiles a {
+  display: inline-block; margin: .5rem .5rem 0 0; padding: .3rem .8rem;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+  text-decoration: none; font-weight: 500;
+}
+.profiles a:hover { border-color: var(--accent); }
+
+nav {
+  position: sticky; top: 0; z-index: 5; background: var(--bg);
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+nav .wrap { display: flex; gap: 1.25rem; overflow-x: auto; scrollbar-width: none; }
+nav .wrap::-webkit-scrollbar { display: none; }
+nav a {
+  flex: none; padding: .8rem 0; font: 500 .85rem var(--sans);
+  color: var(--muted); text-decoration: none;
+}
+nav a:hover { color: var(--accent); }
+
+section { padding-top: 2.75rem; }
+h2 {
+  margin: 0 0 1.1rem; padding-bottom: .5rem; border-bottom: 2px solid var(--accent);
+  font: 600 .85rem var(--sans); letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent);
+}
+.count {
+  margin-left: .6rem; padding: .1rem .5rem; border-radius: 999px;
+  background: var(--accent-soft); font-size: .75rem; letter-spacing: 0;
+}
+h3 { margin: 0; font: inherit; font-weight: 400; }
+p { margin: 0; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .9rem; }
+.card {
+  padding: 1rem 1.1rem; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px;
+}
+.card h3 { font-weight: 700; margin-bottom: .25rem; }
+.card p { color: var(--muted); font-size: .95rem; line-height: 1.5; }
+
+.item { padding: .8rem 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: 0; }
+.item p { color: var(--muted); font-size: .96rem; margin-top: .15rem; }
+
+ul.plain, ol.entries { list-style: none; margin: 0; padding: 0; }
+ul.plain li { padding: .5rem 0; border-bottom: 1px solid var(--line); }
+ul.plain li:last-child { border-bottom: 0; }
+
+ol.entries li {
+  display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: .25rem;
+  padding: .7rem 0; border-bottom: 1px solid var(--line);
+}
+ol.entries li:last-child { border-bottom: 0; }
+.n { font: .82rem/2 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.links { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .4rem; }
+.links a {
+  max-width: 100%; padding: .1rem .55rem; border-radius: 4px; background: var(--accent-soft);
+  font: .78rem/1.6 var(--sans); text-decoration: none; overflow-wrap: anywhere;
+}
+.links a:hover { text-decoration: underline; }
+
+footer {
+  margin-top: 3.5rem; padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--line);
+  font: .82rem var(--sans); color: var(--muted);
+}
+
+@media (max-width: 34rem) {
+  body { font-size: 16px; }
+  header.hero { padding-top: 2.25rem; }
+  header.hero h1 { font-size: 2.1rem; }
+  ol.entries li { grid-template-columns: 2.5rem minmax(0, 1fr); }
+  .emails .sep { display: none; }
+  .emails span { display: block; }
+}
+@media print {
+  nav { display: none; }
+  body { font-size: 11pt; background: #fff; color: #000; }
+  section { padding-top: 1.5rem; }
+  ol.entries li, ul.plain li, .item, .card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="wrap">
+<h1>Mehdi Salimi</h1>
+<p class="role">Faculty Member, Mathematics Department, Kwantlen Polytechnic University (KPU)</p>
+<p class="emails"><span>mehdi.salimi AT kpu.ca</span> <span class="sep">·</span> <span>mehdi.salimi AT tu-dresden.de</span> <span class="sep">·</span> <span>mehdi.salimi AT unirc.it</span></p>
+<p class="profiles"><a href="https://scholar.google.com/citations?user=chpEALQAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.scopus.com/authid/detail.uri?authorId=56189811500">Scopus</a><a href="https://orcid.org/0000-0002-6537-6346">ORCID</a></p>
+</div>
+</header>
+
+<nav aria-label="Sections">
+<div class="wrap">
+<a href="#current-position">Positions</a>
+<a href="#educations-postdoctoral-experiences">Education</a>
+<a href="#research-interests">Interests</a>
+<a href="#research-experiences">Research</a>
+<a href="#awards-and-grants">Awards</a>
+<a href="#selected-peer-reviewed-publications">Publications</a>
+<a href="#preprint-papers">Preprints</a>
+<a href="#conference-and-seminar-presentations">Talks</a>
+<a href="#academic-services">Service</a>
+</div>
+</nav>
+
+<main class="wrap">
+<section id="current-position">
+<h2>Current Position</h2>
+<div class="cards"><div class="card"><h3>Faculty Member</h3><p>Mathematics Department<br>Kwantlen Polytechnic University (KPU)<br>Surrey, British Columbia, Canada</p></div>
+<div class="card"><h3>Senior Member</h3><p>Center for Dynamics, Faculty of Mathematics<br>Technische Universität Dresden<br>01062 Dresden, Germany</p></div>
+<div class="card"><h3>Team Member</h3><p>DECISIONS LAB<br>Università degli Studi Mediterranea di Reggio Calabria<br>RC, Italy</p></div></div>
+</section>
+
+<section id="previous-position">
+<h2>Previous Position</h2>
+<div class="cards"><div class="card"><h3>Faculty Member</h3><p>Department of Mathematics &amp; Statistics<br>St. Francis Xavier University<br>Antigonish, Nova Scotia, Canada</p></div>
+<div class="card"><h3>Faculty Member</h3><p>Department of Mathematics &amp; Statistics<br>McMaster University<br>Hamilton, Ontario, Canada</p></div>
+<div class="card"><h3>Term Lecturer</h3><p>Department of Mathematics<br>Simon Fraser University<br>Burnaby, British Columbia, Canada</p></div></div>
+</section>
+
+<section id="professional-affiliations">
+<h2>Professional Affiliations</h2>
+<ul class="plain">
+<li><p>Canadian Mathematical Society</p></li>
+<li><p>American Mathematical Society</p></li>
+<li><p>Game Theory Society</p></li>
+<li><p>Society of Actuaries</p></li>
+<li><p>Canadian Applied and Industrial Mathematics Society</p></li>
+</ul>
+</section>
+
+<section id="educations-postdoctoral-experiences">
+<h2>Educations &amp; Postdoctoral Experiences</h2>
+<div class="item"><h3><b>Università degli Studi Mediterranea di Reggio Calabria</b> and<b> the MEDAlics</b>, Reggio Calabria, Italy</h3><p>Postdoctoral Researcher, Applied Mathematics, Feb. 2015- Aug. 2015</p><p>Research Subject: Evasion differential games, Numerical Analysis (Iterative methods with memory for finding roots of nonlinear equations)</p></div>
+<div class="item"><h3><b>Technische Universität Dresden</b>, Dresden, Germany</h3><p>Postdoctoral Researcher, Applied Mathematics, Feb. 2014- Feb. 2015</p><p>Research Subject: Pursuit-evasion differential games with mixed constraints, Numerical Analysis (Iterative methods without memory for finding simple roots of nonlinear equations with basins of attractions)</p></div>
+<div class="item"><h3><b>Universiti Putra Malaysia</b>, Serdang, Malaysia</h3><p>Ph.D., Applied Mathematics, 2008-2011</p><p>Dissertation: “Optimal strategies of players in linear differential games”</p></div>
+<div class="item"><h3><b>Tarbiat Moallem (Kharazmi) University</b>, Tehran, Iran</h3><p>M.Sc., Pure Mathematics, 2004 - 2006</p><p>Dissertation: “Arens regularity of the algebra of operators on a Banach space”</p></div>
+<div class="item"><h3><b>Bu-Ali Sina University</b>, Hamedan, Iran</h3><p>B.Sc., Pure Mathematics, 1998 - 2002</p></div>
+</section>
+
+<section id="research-interests">
+<h2>Research Interests</h2>
+<ul class="plain">
+<li><p>Game Theory, Pursuit-Evasion Differential Games</p></li>
+<li><p>Data Science and Machine Learning</p></li>
+<li><p>Mathematical Modeling and ODE</p></li>
+<li><p>Numerical Analysis (root finding - not active now)</p></li>
+<li><p>Probabilistic Normed Spaces (not active now)</p></li>
+</ul>
+</section>
+
+<section id="research-experiences">
+<h2>Research Experiences</h2>
+<div class="item"><h3><b>Visiting Professor</b>, DiGiES at Università degli Studi Mediterranea di Reggio Calabria, Italy, May 9-July 31, 2019</h3><p>Research and Scientific Activities: Data science, Data analysis, Machine learning, Pursuit-evasion differential games, <i>delivering a mini course in data science and machine learning</i> at DiGiES</p></div>
+<div class="item"><h3><b>Collaboration with “Grup de Recerca en Tecnologies Disruptives i Quàntiques aplicades a l'Empresa” as a Committee member,</b> University of Barcelona, Spain, July 2026-present</h3></div>
+<div class="item"><h3><b>Collaboration with the DECISIONS LAB as a team member</b>, Università degli Studi Mediterranea di Reggio Calabria, Italy, May 2019-present</h3><p>Research Subject: Decision-making, Pursuit-evasion differential games</p></div>
+<div class="item"><h3><b>Collaboration with the Center for Dynamics as a senior research member, </b></h3><p>Faculty of Mathematics, Technische Universität Dresden, Germany, Aug. 2013-present</p><p>Research Subject: Pursuit-evasion differential games with players with geometric and integral constraints, Numerical Analysis (Iterative methods without memory for finding simple roots of nonlinear equations with basins of attractions)</p></div>
+<div class="item"><h3><b>Research Fellow</b>, Università degli Studi Mediterranea di Reggio Calabria and the MEDAlics, Research Centre of the University Dante Alighieri in Reggio Calabria, Italy, Aug. 2015-Feb. 2022</h3><p>Research Subject: Pursuit-evasion differential games in convex set, Decision making, Hybrid fuzzy differential equations, Numerical Analysis (Iterative methods for finding multiple roots of nonlinear equations with basins of attractions)</p></div>
+<div class="item"><h3><b>Researcher</b>, Universiti Putra Malaysia, Serdang, Malaysia, Feb. 2016-Feb. 2017</h3><p>Research Subject: Numerical Analysis (Iterative methods for finding multiple roots of nonlinear equations)</p></div>
+<div class="item"><h3><b>Research Assistant</b>, PhD student, Universiti Putra Malaysia, 2008-2011</h3><p>Research Subject: Pursuit-evasion differential games with integral constraints and evasion games</p></div>
+</section>
+
+<section id="awards-and-grants">
+<h2>Awards and Grants</h2>
+<ul class="plain">
+<li><p><b>The 0.6% Faculty Professional Development Fund, </b>$4488, Kwantlen Polytechnic University, 2026</p></li>
+<li><p><b>The 0.6% Faculty Professional Development Fund, </b>$4377, Kwantlen Polytechnic University, 2026</p></li>
+<li><p><b>Conference Travel Grant</b>, The Banff International Research Station for Mathematical Innovation and Discovery (BIRS), and the University of British Columbia Okanagan (UBCO), 2026</p></li>
+<li><p><b>Faculty Mobility for Partnership Building Program,</b> $7000, Global Affairs Canada, 2025</p></li>
+<li><p><b>Guard.me Mobility for Internationalization Fund,</b> $4500, International Projects and Partnerships, Kwantlen Polytechnic University, 2025</p></li>
+<li><p><b>The 0.6% Faculty Professional Development Fund, </b>$4450, Kwantlen Polytechnic University, 2025</p></li>
+<li><p><b>Shastri Scholar Travel Subsidy Grants (SSTSG), </b>$1500, Funded by the Shastri Indo-Canadian Institute (SICI) and the Government of Saskatchewan's Ministry of Advanced Education to promote cross-border academic exchange and collaboration between the Canadian post-secondary institutions and their Indian counterparts, 2024-2025</p></li>
+<li><p><b>Guard.me Mobility for Internationalization Fund, </b>$4000, International Projects and Partnerships, Kwantlen Polytechnic University, 2024</p></li>
+<li><p><b>Conference Travel Grant</b>, $4000, The Institute for Computational and Experimental Research in Mathematics (ICERM) at Brown University, 2024</p></li>
+<li><p><b>Conference Travel Grant</b>, $5000, Kwantlen Polytechnic University, 2024</p></li>
+<li><p><b>Conference Dean’s Travel Grant</b>, $1800, St. Francis Xavier University, 2023</p></li>
+<li><p><b>Research Allowance</b>, 5000 Euro, Mediterranea University of Reggio Calabria, Italy, 2019</p></li>
+<li><p><b>Gold Medal</b>, Invention, Research and Innovation Exhibition (PRPI) 2016, UPM</p></li>
+<li><p><b>IritMED Research Fellowship</b>, 10000 Euro, Instituto di Ricerca per l’Innovazione e la Tecnologia nel Mediterraneo, Italy, 2015-2016</p></li>
+<li><p><b>Bronze Medal</b>, Exhibition of Innovation, Research and Innovation UPM 2010</p></li>
+<li><p><b>Graduate Research Fellowship</b>, Universiti Putra Malaysia, 2009-2010</p></li>
+<li><p><b>Special Graduate Research Allowance</b>, Universiti Putra Malaysia, 2008-2009</p></li>
+</ul>
+</section>
+
+<section id="selected-peer-reviewed-publications">
+<h2>Selected Peer-Reviewed Publications<span class="count">85</span></h2>
+<ol class="entries">
+<li><span class="n">[85]</span><div><p>Samatov, B., Azimov, D., Soyibboev, U., Salimi, M. (2026): The Pursuit Problem of Inertial Objects in a Gravitational Field Under Lawden-Type Constraints on Controls, Dynamic Games and Applications, Published Online on October 22, 2026.</p><span class="links"><a href="https://doi.org/10.1007/s13235-026-00721-2">doi:10.1007/s13235-026-00721-2</a><a href="https://link.springer.com/article/10.1007/s13235-026-00721-2">link.springer.com</a></span></div></li>
+<li><span class="n">[84]</span><div><p><b>Edited Book;</b> Salimi, M., Ahmadian, A. (2026): Learning-Driven Game Theory for AI: Concepts, Models, and Applications. Elsevier, Morgan Kaufmann.</p><span class="links"><a href="https://shop.elsevier.com/books/learning-driven-game-theory-for-ai/salimi/978-0-443-43852-3">shop.elsevier.com</a></span></div></li>
+<li><span class="n">[83]</span><div><p>Touqeer, M., Gilani, S.S., Ahmadian, A., Salimi, M. (2025): Optimization of the air pollution mitigation model using intuitionistic fuzzy trapezoidal preference relations and grey relational analysis, OPSEARCH, Published Online on October 15, 2025.</p><span class="links"><a href="https://doi.org/10.1007/s12597-025-01040-7">doi:10.1007/s12597-025-01040-7</a><a href="https://link.springer.com/article/10.1007/s12597-025-01040-7">link.springer.com</a></span></div></li>
+<li><span class="n">[82]</span><div><p><b>Four Book Chapters;</b> Salimi, M. et al. (2025): Pursuit–Evasion Differential Games with Gronwall-Type Constraints: A Theoretical Study; Optimal pursuit time in a linear differential game with a Gronwall-type constraint; Pursuit-Evasion Game under Lawden-Type Constraints; An Enhanced K-Means Clustering Approach: NBK-means Algorithm, Learning-Driven Game Theory for AI: Concepts, Models, and Applications, Elsevier.</p><span class="links"><a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443438523000218">sciencedirect.com</a><a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B978044343852300022X">sciencedirect.com</a><a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443438523000231">sciencedirect.com</a><a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443438523000267">sciencedirect.com</a></span></div></li>
+<li><span class="n">[81]</span><div><p><b>Book Chapter;</b> Pourmoslemi, A., Nazari, T., Salimi, M. (2025): 2-Normed Groups: Unraveling Computational Properties of 2-Norms. In: Mastorakis, N.E., Rudas, I.J., Shmaliy, Y.S. (eds) Computational Problems in Science and Engineering II. Springer, Cham.</p><span class="links"><a href="https://doi.org/10.1007/978-3-031-78416-3_2">doi:10.1007/978-3-031-78416-3_2</a><a href="https://link.springer.com/chapter/10.1007/978-3-031-78416-3_2">link.springer.com</a></span></div></li>
+<li><span class="n">[80]</span><div><p>Touqeer, M., Rasool, E., Ahmadian, A., Salimi, M., Salahshour, S. (2024): Decision making based on interval type-2 neutrosophic numbers involving the optimal selection of a house, Soft Computing, Published Online on November 7, 2025.</p><span class="links"><a href="https://doi.org/10.1007/s00500-025-10706-9">doi:10.1007/s00500-025-10706-9</a><a href="https://link.springer.com/article/10.1007/s00500-025-10706-9">link.springer.com</a></span></div></li>
+<li><span class="n">[79]</span><div><p>Salahshour, S., Salimi, M., Tehranian, K., Erfanibehrouz, N., Ferrara, M., Ahmadian, A. (2024): Deep prediction on financial market sequence for enhancing economic policies, Decisions in Economics and Finance, published online on October 23, 2024.</p><span class="links"><a href="https://doi.org/10.1007/s10203-024-00488-4">doi:10.1007/s10203-024-00488-4</a><a href="https://link.springer.com/article/10.1007/s10203-024-00488-4">link.springer.com</a></span></div></li>
+<li><span class="n">[78]</span><div><p>Afzal, S., Siddique, I., Abdal, S., Hussain, S., Salimi, M., Ahmadian, A. (2024): The effects of bioconvection, non-Fourier heat flux, andthermal radiations on Williamson nanofluids and Maxwellnanofluids transportation with prescribed thermal conditions, ZAMM - Journal of Applied Mathematics and Mechanics, 104 (9), e202300255.</p><span class="links"><a href="https://doi.org/10.1002/zamm.202300255">doi:10.1002/zamm.202300255</a><a href="https://onlinelibrary.wiley.com/doi/10.1002/zamm.202300255">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[77]</span><div><p>Rahman, M., Sun, M., Salimi, M., Ahmadian, A. (2024): A dimensionally reduction approach to study kink soliton and its fission and fusion process of (3+1)-dimensional KdV-CDG equation, International Journal of Numerical Modelling: Electronic Networks, Devices and Fields, 37 (4), e3271.</p><span class="links"><a href="https://doi.org/10.1002/jnm.3271">doi:10.1002/jnm.3271</a><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/jnm.3271">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[76]</span><div><p>Jeon, J., Manirathinam, T., Geetha, S., Narayanamoorthy, S. Salimi, M., Ahmadian, A. (2024): An identification of optimal waste disposal method for dumpsite remediation using the fermatean fuzzy multi-criteria decision-making method, Environmental Science and Pollution Research, Environmental Science and Pollution Research, 32, 19481–19502.</p><span class="links"><a href="https://doi.org/10.1007/s11356-024-32366-2">doi:10.1007/s11356-024-32366-2</a><a href="https://link.springer.com/article/10.1007/s11356-024-32366-2">link.springer.com</a></span></div></li>
+<li><span class="n">[75]</span><div><p>Badakaya, A.J., Tsoho, S.M., Salimi, M. (2025): On Some l-Catch Pursuit Differential Games with Different Players’ Dynamic Equations, Differential Equations and Dynamical Systems, 33, 1175-1187.</p><span class="links"><a href="https://doi.org/10.1007/s12591-023-00673-8">doi:10.1007/s12591-023-00673-8</a><a href="https://link.springer.com/article/10.1007/s12591-023-00673-8">link.springer.com</a></span></div></li>
+<li><span class="n">[74]</span><div><p>Mishra, S., Mondal, H., Behl, R., Salimi, M. (2024): The Impact of Thermal Radiation on Mixed Convective Unsteady Nanofluid Flow in a Revolving Vertical Cone, Mathematics, 12, 349.</p><span class="links"><a href="https://doi.org/10.3390/math12020349">doi:10.3390/math12020349</a><a href="https://www.mdpi.com/2227-7390/12/2/349">mdpi.com</a></span></div></li>
+<li><span class="n">[73]</span><div><p>Touqeer, M., Umer, R., Ahmad, M.N., Salimi, M., Ahmadian, A. (2024): Signed distance-based approach for multiple criteria group decision-making with incomplete information using interval type-2 neutrosophic numbers, Multimedia Tools and Applications, 83, 8439-8466.</p><span class="links"><a href="https://doi.org/10.1007/s11042-023-15619-z">doi:10.1007/s11042-023-15619-z</a><a href="https://link.springer.com/article/10.1007/s11042-023-15619-z">link.springer.com</a></span></div></li>
+<li><span class="n">[72]</span><div><p>Badakaya, A.J., Abdullahi, H., Salimi, M. (2024): A Pursuit Game in a Closed Convex Set on a Euclidean Space, Differential Equations and Dynamical Systems, 32, 1215-1224.</p><span class="links"><a href="https://doi.org/10.1007/s12591-022-00621-y">doi:10.1007/s12591-022-00621-y</a><a href="https://link.springer.com/article/10.1007/s12591-022-00621-y">link.springer.com</a></span></div></li>
+<li><span class="n">[71]</span><div><p><b>Book Chapter;</b> Paul, S., Mahata, A., Mukherjee S., Mahato, S.K., Salimi, M., Roy, B. (2023): Study of Fuzzy Fractional Caputo Order Approach to Diabetes Model, In: Jana, C., Pal, M., Muhiuddin, G., Liu, P. (eds) Fuzzy Optimization, Decision-making and Operations Research. Springer, Cham.</p><span class="links"><a href="https://doi.org/10.1007/978-3-031-35668-1_19">doi:10.1007/978-3-031-35668-1_19</a><a href="https://link.springer.com/chapter/10.1007/978-3-031-35668-1_19">link.springer.com</a></span></div></li>
+<li><span class="n">[70]</span><div><p>Alamin, A., Rahaman, M., Mondal, S.P., Alam, S. Salimi, M., Ahmadian, A. (2023): Analysis on the behavior of the logistic fixed effort harvesting model through the difference equation under uncertainty, International Journal of Modelling and Simulation, published online on August 20, 2023.</p><span class="links"><a href="https://doi.org/10.1080/02286203.2023.2246830">doi:10.1080/02286203.2023.2246830</a><a href="https://www.tandfonline.com/doi/abs/10.1080/02286203.2023.2246830?src=&amp;journalCode=tjms20">tandfonline.com</a></span></div></li>
+<li><span class="n">[69]</span><div><p>Saeed, M.J., Tahir, M., Imran Asjad, M., Zain ul Abedin, Maqsood, M., Ahmadian, A., Salimi, M. (2023): Chemically radiative and mixed convection solute transfer in boundary-layer flow of Jeffrey nanofluid along an inclined stretching cylinder with joule heating and double stratification impacts, Journal of Applied Mathematics and Mechanics, 103(6), e202200115.</p><span class="links"><a href="https://doi.org/10.1002/zamm.202200115">doi:10.1002/zamm.202200115</a><a href="https://onlinelibrary.wiley.com/doi/10.1002/zamm.202200115">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[68]</span><div><p>Haidong, Q., Rahmana, M., Al Hazmi, S., Yassen, M., Salahshour, S., Salimi, M., Ahmadian, A. (2023): Analysis of non-equilibrium 4D dynamical system with fractal fractional Mittag-Leffler kernel, Engineering Science and Technology, an International Journal, 37, 101319.</p><span class="links"><a href="https://doi.org/10.1016/j.jestch.2022.101319">doi:10.1016/j.jestch.2022.101319</a><a href="https://www.sciencedirect.com/science/article/pii/S2215098622002282">sciencedirect.com</a></span></div></li>
+<li><span class="n">[67]</span><div><p>Abdal, S., Siddique, I., Ahmadian, A, Salahshour, S., Salimi, M. (2023): Enhanced heat transportation for bio-convective motion of Maxwell nanofluids over a stretching sheet with Cattaneo-Christov flux, Mechanics of Time-Dependent Materials, 27, 1257-1272.</p><span class="links"><a href="https://doi.org/10.1007/s11043-022-09551-2">doi:10.1007/s11043-022-09551-2</a><a href="https://link.springer.com/article/10.1007/s11043-022-09551-2">link.springer.com</a></span></div></li>
+<li><span class="n">[66]</span><div><p>Rahaman, M., Mondal, S.P., Alam, S., Metwally, A.S.M., Salahshour, S., Salimi, M., Ahmadian, A. (2022): Manifestation of Interval Uncertainties for Fractional Differential Equations under Conformable Derivative, Chaos, Solitons and Fractals, 165 (1), 112751.</p><span class="links"><a href="https://doi.org/10.1016/j.chaos.2022.112751">doi:10.1016/j.chaos.2022.112751</a><a href="https://www.sciencedirect.com/science/article/pii/S0960077922009304">sciencedirect.com</a></span></div></li>
+<li><span class="n">[65]</span><div><p>Asjad, M.I., Ikram, M.D., Ahmadian, A., Salahshour, S., Salimi, M. (2022): New solutions of generalized MHD viscous fluid flow with thermal memory and bioconvection, Journal of Thermal Analysis and Calorimetry, 147, 14019-14029.</p><span class="links"><a href="https://doi.org/10.1007/s10973-022-11609-9">doi:10.1007/s10973-022-11609-9</a><a href="https://link.springer.com/article/10.1007/s10973-022-11609-9">link.springer.com</a></span></div></li>
+<li><span class="n">[64]</span><div><p>Paul, S., Mahata, A., Mukherjee, S., Roy, B., Salimi, M., Ahmadian, A. (2022): Study of fractional order SEIR epidemic model and effect of vaccination on the spread of COVID-19, International Journal of Applied and Computational Mathematics, 8, 237.</p><span class="links"><a href="https://doi.org/10.1007/s40819-022-01411-4">doi:10.1007/s40819-022-01411-4</a><a href="https://link.springer.com/article/10.1007/s40819-022-01411-4">link.springer.com</a></span></div></li>
+<li><span class="n">[63]</span><div><p>Kamran, K., Ahmadian, A, Salimi, M., Salahshour, S. (2022): Local RBF Method for Transformed Three Dimensional Sub-Diffusion Equations, International Journal of Applied and Computational Mathematics, 8, 147.</p><span class="links"><a href="https://doi.org/10.1007/s40819-022-01338-w">doi:10.1007/s40819-022-01338-w</a><a href="https://link.springer.com/article/10.1007/s40819-022-01338-w">link.springer.com</a></span></div></li>
+<li><span class="n">[62]</span><div><p>Abdal, S., Siddique, I., Saif Ud Din, I., Ahmadian, A, Hussain, S., Salimi, M. (2022): Significance of magnetohydrodynamic Williamson Sutterby nanofluid due to a rotating cone with bioconvection and anisotropic slip, ZAMM - Journal of Applied Mathematics and Mechanics, 102, e202100503.</p><span class="links"><a href="https://doi.org/10.1002/zamm.202100503">doi:10.1002/zamm.202100503</a><a href="https://onlinelibrary.wiley.com/doi/10.1002/zamm.202100503">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[61]</span><div><p>Sharifi, S., Badakaya, A.J., Salimi, M. (2022): On game value for a pursuit‑evasion differential game with state and integral constraints, Japan Journal of Industrial and Applied Mathematics, 39, 653-668.</p><span class="links"><a href="https://doi.org/10.1007/s13160-022-00501-6">doi:10.1007/s13160-022-00501-6</a><a href="https://link.springer.com/article/10.1007/s13160-022-00501-6">link.springer.com</a></span></div></li>
+<li><span class="n">[60]</span><div><p>Habib, D., Salamat, N., Abdal, S., Siddique, I., Salimi, M., Ahmadian, A. (2022): On time dependent MHD nanofluid dynamics due to enlarging sheet with bioconvection and two thermal boundary conditions, Microfluid Nanofluid, 26, 11.</p><span class="links"><a href="https://doi.org/10.1007/s10404-021-02514-y">doi:10.1007/s10404-021-02514-y</a><a href="https://link.springer.com/article/10.1007/s10404-021-02514-y">link.springer.com</a></span></div></li>
+<li><span class="n">[59]</span><div><p>Khademi, M., Sharifi, S., Salimi, M., Pansera, B., Ferrara, M. (2022): An Interval-Stochastic Compromise Programming for Urban Water Resource Allocation, AAPP | Atti della Accademia Peloritana dei Pericolanti Classe di Scienze Fisiche, Matematiche e Naturali, 100 (1), A4.</p><span class="links"><a href="https://doi.org/10.1478/AAPP.1001A4">doi:10.1478/AAPP.1001A4</a><a href="https://cab.unime.it/journals/index.php/AAPP/article/view/AAPP.1001A4">cab.unime.it</a></span></div></li>
+<li><span class="n">[58]</span><div><p>Abdal, S., Siddique, I., Afzal, S., Sharifi, S., Salimi, M., Ahmadian, A. (2022): An Analysis for Variable Physical Properties Involved in the Nano-Biofilm Transportation of Sutterby Fluid across Shrinking/Stretching Surface, Nanomaterials, 12 (4), 599.</p><span class="links"><a href="https://doi.org/10.3390/nano12040599">doi:10.3390/nano12040599</a><a href="https://www.mdpi.com/2079-4991/12/4/599">mdpi.com</a></span></div></li>
+<li><span class="n">[57]</span><div><p>Pourmoslemi, A., Rajabi, S., Salimi, M., Ferrara, M. (2022): A Fuzzy Method for Joint Resource Allocation and Stable Pairing in D2D Communications, Applied Sciences, 12 (3), 1343.</p><span class="links"><a href="https://doi.org/10.3390/app12031343">doi:10.3390/app12031343</a><a href="https://www.mdpi.com/2076-3417/12/3/1343">mdpi.com</a></span></div></li>
+<li><span class="n">[56]</span><div><p>Pourmoslemi, A., Rajabi, S., Salimi, M., Ahmadian, A. (2022): Fuzzy Routing Protocol for D2D Communications based on Probabilistic Normed Spaces, Wireless Personal Communications, 122, 2505-2520.</p><span class="links"><a href="https://doi.org/10.1007/s11277-021-09009-7">doi:10.1007/s11277-021-09009-7</a><a href="https://link.springer.com/article/10.1007/s11277-021-09009-7">link.springer.com</a></span></div></li>
+<li><span class="n">[55]</span><div><p>Ibragimov, G., Ferrara, M., Idham, A., Salimi, M., Ismail, N. (2022): Pursuit and Evasion Games for an Infinite System of Differential Equations, Bull. Malays. Math. Sci. Soc, 45, 69-81.</p><span class="links"><a href="https://doi.org/10.1007/s40840-021-01176-x">doi:10.1007/s40840-021-01176-x</a><a href="https://link.springer.com/article/10.1007%2Fs40840-021-01176-x">link.springer.com</a></span></div></li>
+<li><span class="n">[54]</span><div><p>Lagana, I.R., Sharifi, S., Khademi, M., Salimi, M., Ferrara, M. (2022): Analysis of some incentives on two‐echelon reverse supply chain with a strategic consumer: The case of unwanted medications in households, Journal of Multi-Criteria Decision Analysis, 29, 37-48.</p><span class="links"><a href="https://doi.org/10.1002/mcda.1736">doi:10.1002/mcda.1736</a><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/mcda.1736">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[53]</span><div><p>Touqeer, M., Umer, R., Ahmadian, A., Salahshour, S., Salimi, M. (2022): Signed Distance-Based Closeness Coeﬃcients Approach for Solving Inverse Non-Linear Programming Models for multiple criteria group decision-making Using Interval Type-2 Pythagorean Fuzzy Numbers, Granular Computing, 7, 881–901.</p><span class="links"><a href="https://doi.org/10.1007/s41066-021-00301-2">doi:10.1007/s41066-021-00301-2</a><a href="https://link.springer.com/article/10.1007/s41066-021-00301-2">link.springer.com</a></span></div></li>
+<li><span class="n">[52]</span><div><p>Haidong, Q., Rahman, M., Arfan, M, Salimi, M., Salahshour, S., Ahmadian, A. (2023): Fractal-fractional dynamical system of Typhoid disease including protection from infection, Engineering with Computers, 39, 1553-1562.</p><span class="links"><a href="https://doi.org/10.1007/s00366-021-01536-y">doi:10.1007/s00366-021-01536-y</a><a href="https://link.springer.com/article/10.1007/s00366-021-01536-y">link.springer.com</a></span></div></li>
+<li><span class="n">[51]</span><div><p>Amin, R., Ahmadian, A., Alreshidi, N.A., Gao, L., Salimi, M. (2021): Existence and Computational Results to Volterra-Fredholm Integro-Differential Equations Involving Delay Term, Computational and Applied Mathematics, 40, 276.</p><span class="links"><a href="https://doi.org/10.1007/s40314-021-01643-y">doi:10.1007/s40314-021-01643-y</a><a href="https://link.springer.com/article/10.1007/s40314-021-01643-y">link.springer.com</a></span></div></li>
+<li><span class="n">[50]</span><div><p>Shariq, M., Singha, K., Bajuri, M.Y., Pantelous, A., Ahmadian, A., Salimi, M. (2021): A Secure and Reliable RFID Authentication Protocol using Schnorr Digital Cryptosystem for IoT-enabled Healthcare in COVID-19 Scenario, Sustainable Cities and Society, 75, 103354.</p><span class="links"><a href="https://doi.org/10.1016/j.scs.2021.103354">doi:10.1016/j.scs.2021.103354</a><a href="https://www.sciencedirect.com/science/article/pii/S2210670721006296">sciencedirect.com</a></span></div></li>
+<li><span class="n">[49]</span><div><p>Pourmoslemi, A., Nazari, T., Salimi, M. (2021): Inner Product Groups and Riesz Representation Theorem, Symmetry, 13 (10), 1946.</p><span class="links"><a href="https://doi.org/10.3390/sym13101946">doi:10.3390/sym13101946</a><a href="https://www.mdpi.com/2073-8994/13/10/1946">mdpi.com</a></span></div></li>
+<li><span class="n">[48]</span><div><p>Kamran, K., Ahmadian, A., Salahshour, S., Salimi, M. (2021): A robust numerical approximation of advection diffusion equations with nonsingular kernel derivative, Physica Scripta, 96, 124015.</p><span class="links"><a href="https://doi.org/10.1088/1402-4896/ac1ccf">doi:10.1088/1402-4896/ac1ccf</a><a href="https://iopscience.iop.org/article/10.1088/1402-4896/ac1ccf">iopscience.iop.org</a></span></div></li>
+<li><span class="n">[47]</span><div><p>Asjad, M., Rehman, S., Ahmadian, A., Salahshour, S., Salimi, M. (2021): First Solution of Fractional Bioconvection with Power Law Kernel for a Vertical Surface, Mathematics, 9 (12), 1366.</p><span class="links"><a href="https://doi.org/10.3390/math9121366">doi:10.3390/math9121366</a><a href="https://www.mdpi.com/2227-7390/9/12/1366">mdpi.com</a></span></div></li>
+<li><span class="n">[46]</span><div><p>Kanwar, V., Sharma, P., Argyros, I., Behl, R., Argyros, Ch., Ahmadian, A., Salimi, M. (2021): Geometrically Constructed Family of the Simple Fixed Point Iteration Method, Mathematics, 9 (6), 694.</p><span class="links"><a href="https://doi.org/10.3390/math9060694">doi:10.3390/math9060694</a><a href="https://www.mdpi.com/2227-7390/9/6/694">mdpi.com</a></span></div></li>
+<li><span class="n">[45]</span><div><p>Singh, J., Ahmadian, A., Sushila, R., Kumar, D., Baleanu, D., Salimi, M., Salahshour, S. (2021): An efficient computational approach for local fractional Poisson equation in fractal media, Numerical Methods for Partial Differential Equations, 37, 1439-1448.</p><span class="links"><a href="https://doi.org/10.1002/num.22589">doi:10.1002/num.22589</a><a href="https://onlinelibrary.wiley.com/doi/10.1002/num.22589">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[44]</span><div><p>Salimi, M. (2026): A Pursuit-Evasion Game with Hybrid System of Dynamics, Mathematical Methods in the Applied Sciences, 49, 3437-3442.</p><span class="links"><a href="https://doi.org/10.1002/mma.7053">doi:10.1002/mma.7053</a><a href="https://onlinelibrary.wiley.com/doi/10.1002/mma.7053">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[43]</span><div><p>Kansal, M., Alshomrani, A.S., Bhalla, S., Behl, R., Salimi, M. (2020): One parameter optimal derivative-free family to find the multiple roots of algebraic nonlinear equation, Mathematics, 8 (12), 2223.</p><span class="links"><a href="https://doi.org/10.3390/math8122223">doi:10.3390/math8122223</a><a href="https://www.mdpi.com/2227-7390/8/12/2223">mdpi.com</a></span></div></li>
+<li><span class="n">[42]</span><div><p>Rahiminasab, A., Tirandazi, P., Ebadi, M.J., Ahmadian, A., Salimi, M. (2020): An Energy-Aware Method for Selecting Cluster Heads in Wireless Sensor Networks, Applied Sciences, 10 (21), 7886.</p><span class="links"><a href="https://doi.org/10.3390/app10217886">doi:10.3390/app10217886</a><a href="https://www.mdpi.com/2076-3417/10/21/7886">mdpi.com</a></span></div></li>
+<li><span class="n">[41]</span><div><p>Amin, R., Shah, K., Khan, I., Asif, M., Salimi, M., Ahmadian, A. (2020): Eﬃcient numerical scheme for the solution of tenth order boundary value problems by Haar wavelet method, Mathematics, 8 (11), 1847.</p><span class="links"><a href="https://doi.org/10.3390/math8111874">doi:10.3390/math8111874</a><a href="https://www.mdpi.com/2227-7390/8/11/1874">mdpi.com</a></span></div></li>
+<li><span class="n">[40]</span><div><p>Behl, R., Alharbi, S., Mallawi, F., Salimi, M. (2020): An optimal derivative free Ostrowski's scheme for multiple roots of nonlinear equations, Mathematics, 8 (10), 1809.</p><span class="links"><a href="https://doi.org/10.3390/math8101809">doi:10.3390/math8101809</a><a href="https://www.mdpi.com/2227-7390/8/10/1809">mdpi.com</a></span></div></li>
+<li><span class="n">[39]</span><div><p>Mahata, A., Mondal, S.P., Roy, B., Alam, S., Salimi, M., Ahmadian, A., Ferrara M. (2020): Influence of impreciseness in designing tritrophic level complex food chain modeling in interval environment, Advances in Difference Equations, 399.</p><span class="links"><a href="https://doi.org/10.1186/s13662-020-02841-4">doi:10.1186/s13662-020-02841-4</a><a href="https://link.springer.com/article/10.1186/s13662-020-02841-4">link.springer.com</a></span></div></li>
+<li><span class="n">[38]</span><div><p>Behl, R., Argyros, I., Argyros, M., Salimi, M., Alsolami, A.J. (2020): An Iteration Function Having Optimal Eighth-Order of Convergence for Multiple Roots and Local Convergence, Mathematics, 8 (9), 1419.</p><span class="links"><a href="https://doi.org/10.3390/math8091419">doi:10.3390/math8091419</a><a href="https://www.mdpi.com/2227-7390/8/9/1419">mdpi.com</a></span></div></li>
+<li><span class="n">[37]</span><div><p>Debnath, B., Chandra Das, J., Debashis, D., Prasad Mondal, S., Ahmadian, A., Salimi, M., Ferrara, M. (2020): Security Analysis with Novel Image Masking Based Quantum-Dot Cellular Automata Information Security Model, IEEE Access, 8, 117159-117172.</p><span class="links"><a href="https://doi.org/10.1109/ACCESS.2020.3002081">doi:10.1109/ACCESS.2020.3002081</a><a href="https://ieeexplore.ieee.org/document/9115653">ieeexplore.ieee.org</a></span></div></li>
+<li><span class="n">[36]</span><div><p>Alamin, A., Mondal, S., Shariful, A., Ahmadian, A., Salahshour, S., Salimi, M. (2020): Solution and interpretation of Neutrosophic homogeneous difference equation, Symmetry, 12 (7), 1091.</p><span class="links"><a href="https://doi.org/10.3390/sym12071091">doi:10.3390/sym12071091</a><a href="https://www.mdpi.com/2073-8994/12/7/1091">mdpi.com</a></span></div></li>
+<li><span class="n">[35]</span><div><p>Salahshour, S., Ahmadian, A., Salimi, M., Pansera, B., Ferrara, M. (2020): A new Lyapunov stability analysis of fractional-order systems with nonsingular kernel derivative, Alexandria Engineering Journal, 59 (5), 2985-2990.</p><span class="links"><a href="https://doi.org/10.1016/j.aej.2020.03.040">doi:10.1016/j.aej.2020.03.040</a><a href="https://www.sciencedirect.com/science/article/pii/S1110016820301423">sciencedirect.com</a></span></div></li>
+<li><span class="n">[34]</span><div><p>Pourmoslemi, A., Rezaei, Sh., Nazari, T., Salimi, M. (2020): Generalizations of Kannan and Reich Fixed Point Theorems, Using Sequentially Convergent Mappings and Subadditive Altering Distance Functions, Mathematics, 8 (9), 1432.</p><span class="links"><a href="https://doi.org/10.3390/math8091432">doi:10.3390/math8091432</a><a href="https://www.mdpi.com/2227-7390/8/9/1432">mdpi.com</a></span></div></li>
+<li><span class="n">[33]</span><div><p>Behl, R., Kansal, M., Salimi, M. (2020): Modified King’s Family for Multiple Zeros of Scalar Nonlinear Functions, Mathematics, 8 (5), 827.</p><span class="links"><a href="https://doi.org/10.3390/math8050827">doi:10.3390/math8050827</a><a href="https://www.mdpi.com/2227-7390/8/5/827">mdpi.com</a></span></div></li>
+<li><span class="n">[32]</span><div><p>Pourmoslemi, A., Ferrara, M., Pansera, B., Salimi, M. (2020): Probabilistic norms on the homeomorphisms of groups, Soft Computing, 24, 7021-7028.</p><span class="links"><a href="https://doi.org/10.1007/s00500-020-04818-7">doi:10.1007/s00500-020-04818-7</a><a href="https://link.springer.com/article/10.1007/s00500-020-04818-7">link.springer.com</a></span></div></li>
+<li><span class="n">[31]</span><div><p>Aleem, M., Imran, M.A., Ahmadian, A., Salimi, M., Ferrara, M. (2020): Heat transfer analysis of channel flow of MHD Jeffrey fluid subject to generalized boundary conditions, The European Physical Journal Plus, 135, 26.</p><span class="links"><a href="https://doi.org/10.1140/epjp/s13360-019-00071-6">doi:10.1140/epjp/s13360-019-00071-6</a><a href="https://link.springer.com/article/10.1140/epjp/s13360-019-00071-6">link.springer.com</a></span></div></li>
+<li><span class="n">[30]</span><div><p>Kumar, S., Ahmadian, A., Kumar, R., Kumar, D., Singh, J., Baleanu, D., Salimi, M. (2020): An Efficient Numerical Method for Fractional SIR Epidemic Model of Infectious Disease by Using Bernstein Wavelets, Mathematics, 8 (4), 558.</p><span class="links"><a href="https://doi.org/10.3390/math8040558">doi:10.3390/math8040558</a><a href="https://www.mdpi.com/2227-7390/8/4/558">mdpi.com</a></span></div></li>
+<li><span class="n">[29]</span><div><p>Ferrara, M., Ibragimov, I., Idham, A., Salimi, M. (2020): Pursuit Differential Game of Many Pursuers with Integral Constraints on Compact Convex Set, Bull. Malays. Math. Sci. Soc, 43, 2929-2950.</p><span class="links"><a href="https://doi.org/10.1007/s40840-019-00844-3">doi:10.1007/s40840-019-00844-3</a><a href="https://link.springer.com/article/10.1007%2Fs40840-019-00844-3">link.springer.com</a></span></div></li>
+<li><span class="n">[28]</span><div><p>Behl, R., Alsulami, A.J., Pansera, B.A., Al-Hamdan, W.M., Salimi, M., Ferrara, M. (2019): A New Optimal Family of Schröder’s Method for Multiple Zeros, Mathematics, 7 (11), 1076.</p><span class="links"><a href="https://doi.org/10.3390/math7111076">doi:10.3390/math7111076</a><a href="https://www.mdpi.com/2227-7390/7/11/1076">mdpi.com</a></span></div></li>
+<li><span class="n">[27]</span><div><p>Salimi, M., Ferrara, M. (2019): Differential game of optimal pursuit of one evader by many pursuers, International Journal of Game Theory, 48 (2), 481-490.</p><span class="links"><a href="https://doi.org/10.1007/s00182-018-0638-6">doi:10.1007/s00182-018-0638-6</a><a href="https://link.springer.com/article/10.1007/s00182-018-0638-6">link.springer.com</a></span></div></li>
+<li><span class="n">[26]</span><div><p>Salahshour, S., Ahmadian, A., Salimi, M., Ferrara, M., Baleanu, D. (2019): Asymptotic solutions of fractional interval differential equations with nonsingular kernel derivative, Chaos, 29 (083110) 1-18.</p><span class="links"><a href="https://doi.org/10.1063/1.5096022">doi:10.1063/1.5096022</a><a href="https://aip.scitation.org/doi/10.1063/1.5096022">aip.scitation.org</a></span></div></li>
+<li><span class="n">[25]</span><div><p>Salimi, M., Behl, R. (2019): Sixteenth-Order Optimal Iterative Scheme Based on Inverse Interpolatory Rational Function for Nonlinear Equations, Symmetry, 11 (5), 691.</p><span class="links"><a href="https://doi.org/10.3390/sym11050691">doi:10.3390/sym11050691</a><a href="https://www.mdpi.com/2073-8994/11/5/691">mdpi.com</a></span></div></li>
+<li><span class="n">[24]</span><div><p>Jamaludin, N.A.A., Nik Long, N.M.A., Salimi, M., Sharifi, S. (2019): Review of some iterative methods for solving nonlinear equations with multiple zeros, Afrika Matematika, 30 (3-4), 355-369.</p><span class="links"><a href="https://doi.org/10.1007/s13370-018-00650-3">doi:10.1007/s13370-018-00650-3</a><a href="https://link.springer.com/article/10.1007/s13370-018-00650-3">link.springer.com</a></span></div></li>
+<li><span class="n">[23]</span><div><p>Behl, R., Salimi, M., Ferrara, M., Sharifi, S., Samaher K.A. (2019): Some Real-Life Applications of a Newly Constructed Derivative Free Iterative Scheme, Symmetry, 11 (2), 239.</p><span class="links"><a href="https://doi.org/10.3390/sym11020239">doi:10.3390/sym11020239</a><a href="https://www.mdpi.com/2073-8994/11/2/239">mdpi.com</a></span></div></li>
+<li><span class="n">[22]</span><div><p>Salimi, M. (2018): A research contribution on an evasion problem, SeMA Journal, 75 (1), 139-144.</p><span class="links"><a href="https://doi.org/10.1007/s40324-017-0122-4">doi:10.1007/s40324-017-0122-4</a><a href="https://link.springer.com/article/10.1007/s40324-017-0122-4">link.springer.com</a></span></div></li>
+<li><span class="n">[21]</span><div><p>Salimi, M., Nik Long, N.M.A., Sharifi, S., Bruno, P. (2018): A multi-point iterative method for solving nonlinear equations with optimal order of convergence, Japan Journal of Industrial and Applied Mathematics, 35, 497-509.</p><span class="links"><a href="https://doi.org/10.1007/s13160-017-0294-4">doi:10.1007/s13160-017-0294-4</a><a href="https://link.springer.com/article/10.1007/s13160-017-0294-4">link.springer.com</a></span></div></li>
+<li><span class="n">[20]</span><div><p>Jamaludin, N.A.A., Nik Long, N.M.A., Salimi, M., Ismail, F. (2018): New Third Order Convergence Iterative Method for Finding Multiple Roots of Nonlinear Equations, Menemui Matematik (Discovering Mathematics), 40 (2), 64-71.</p><span class="links"><a href="https://einspem.upm.edu.my/dismath/paper/2018/MMv40(2)_64_71.pdf">einspem.upm.edu.my</a></span></div></li>
+<li><span class="n">[19]</span><div><p>Ferrara, M., Ibraimov, G., Salimi, M. (2017): Pursuit-evasion game of many players with coordinate-wise integral constraints on a convex set in the plane, AAPP | Atti della Accademia Peloritana dei Pericolanti Classe di Scienze Fisiche, Matematiche e Naturali, 95 (2), A6.</p><span class="links"><a href="https://doi.org/10.1478/AAPP.952A6">doi:10.1478/AAPP.952A6</a><a href="http://cab.unime.it/journals/index.php/AAPP/article/view/AAPP.952A6">cab.unime.it</a></span></div></li>
+<li><span class="n">[18]</span><div><p>Ferrara, M., Rasouli, S., Khademi, M., Salimi, M. (2017): A robust optimization model for a decision making problem: An application for stock market, Operations Research Perspectives, 4, 136-141.</p><span class="links"><a href="https://doi.org/10.1016/j.orp.2017.10.001">doi:10.1016/j.orp.2017.10.001</a><a href="https://www.sciencedirect.com/science/article/pii/S2214716017300453">sciencedirect.com</a></span></div></li>
+<li><span class="n">[17]</span><div><p>Paripour, M., Ferrara, M., Salimi, M. (2017): Approximate solutions by artificial neural network of hybrid fuzzy differential equations, Advances in Mechanical Engineering, 9 (9), 1-9.</p><span class="links"><a href="https://doi.org/10.1177/1687814017717429">doi:10.1177/1687814017717429</a><a href="https://journals.sagepub.com/doi/full/10.1177/1687814017717429">journals.sagepub.com</a></span></div></li>
+<li><span class="n">[16]</span><div><p>Ferrara, M., Khademi, M., Salimi, M., Sharifi, S. (2017): A Dynamic Stackelberg Game of Supply Chain for a Corporate Social Responsibility, Discrete Dynamics in Nature and Society, vol. 2017, Article ID 8656174, 8 pages.</p><span class="links"><a href="https://doi.org/10.1155/2017/8656174">doi:10.1155/2017/8656174</a><a href="https://www.hindawi.com/journals/ddns/2017/8656174/">hindawi.com</a></span></div></li>
+<li><span class="n">[15]</span><div><p>Nik Long, N.M.A., Salimi, M., Sharifi, S., Ferrara, M. (2017): Developing a new family of Newton–Secant method with memory based on a weight function, SeMA Journal, 74 (4), 503-512.</p><span class="links"><a href="https://doi.org/10.1007/s40324-016-0097-6">doi:10.1007/s40324-016-0097-6</a><a href="http://link.springer.com/article/10.1007/s40324-016-0097-6">link.springer.com</a></span></div></li>
+<li><span class="n">[14]</span><div><p>Salimi, M., Lotfi, T., Sharifi, S., Siegmund, S. (2017): Optimal Newton-Secant like methods without memory for solving nonlinear equations with its dynamics, International Journal of Computer Mathematics, 94 (9), 1759-1777.</p><span class="links"><a href="https://doi.org/10.1080/00207160.2016.1227800">doi:10.1080/00207160.2016.1227800</a><a href="http://www.tandfonline.com/doi/abs/10.1080/00207160.2016.1227800?journalCode=gcom20">tandfonline.com</a></span></div></li>
+<li><span class="n">[13]</span><div><p>Ferrara, M., Sharifi, S., Salimi, M. (2017): Computing multiple zeros by using a parameter in Newton-Secant method, SeMA Journal, 74 (4), 361-369.</p><span class="links"><a href="https://doi.org/10.1007/s40324-016-0074-0">doi:10.1007/s40324-016-0074-0</a><a href="http://link.springer.com/article/10.1007/s40324-016-0074-0">link.springer.com</a></span></div></li>
+<li><span class="n">[12]</span><div><p>Matthies, G., Salimi, M., Varona, J.L., Sharifi, S. (2016): An optimal three-point eighth-order iterative method without memory for solving nonlinear equations with its dynamics, Japan Journal of Industrial and Applied Mathematics, 33 (3), 751-766.</p><span class="links"><a href="https://doi.org/10.1007/s13160-016-0229-5">doi:10.1007/s13160-016-0229-5</a><a href="http://link.springer.com/article/10.1007/s13160-016-0229-5">link.springer.com</a></span></div></li>
+<li><span class="n">[11]</span><div><p>Sharifi, S., Ferrara, M., Salimi, M., Siegmund, S. (2016): New modification of Maheshwari method with optimal eighth order of convergence for solving nonlinear equations, Open Mathematics (formerly Central European Journal of Mathematics), 14, 443-451.</p><span class="links"><a href="https://doi.org/10.1515/math-2016-0041">doi:10.1515/math-2016-0041</a><a href="http://www.degruyter.com/view/j/math.2016.14.issue-1/math-2016-0041/math-2016-0041.xml?format=INT">degruyter.com</a></span></div></li>
+<li><span class="n">[10]</span><div><p>Sharifi, S., Salimi, M., Siegmund, S., Lotfi, T. (2016): A new class of optimal four-point methods with convergence order 16 for solving nonlinear equations, Mathematics and Computers in Simulation, 119, 69-90.</p><span class="links"><a href="https://doi.org/10.1016/j.matcom.2015.08.011">doi:10.1016/j.matcom.2015.08.011</a><a href="http://www.sciencedirect.com/science/article/pii/S0378475415001767">sciencedirect.com</a></span></div></li>
+<li><span class="n">[9]</span><div><p>Salimi, M., Ibragimov, G., Siegmund, S., Sharifi, S. (2016): On a Fixed Duration Pursuit Differential Game with Geometric and Integral Constraints, Dynamic Games and Applications, 6 (3), 409-425.</p><span class="links"><a href="https://doi.org/10.1007/s13235-015-0161-3">doi:10.1007/s13235-015-0161-3</a><a href="http://link.springer.com/article/10.1007%2Fs13235-015-0161-3">link.springer.com</a></span></div></li>
+<li><span class="n">[8]</span><div><p>Sharifi, S., Siegmund, S., Salimi, M. (2016): Solving nonlinear equations by a derivative-free form of king's family with memory, Calcolo, 53 (2), 201-215.</p><span class="links"><a href="https://doi.org/10.1007/s10092-015-0144-1">doi:10.1007/s10092-015-0144-1</a><a href="http://link.springer.com/article/10.1007%2Fs10092-015-0144-1">link.springer.com</a></span></div></li>
+<li><span class="n">[7]</span><div><p>Lotfi, T., Sharifi, S., Salimi, M., Siegmund, S. (2015): A new class of three point methods with optimal convergence order eight and its dynamics, Numerical Algorithms, 68 (2), 261-288.</p><span class="links"><a href="https://doi.org/10.1007/s11075-014-9843-y">doi:10.1007/s11075-014-9843-y</a><a href="http://link.springer.com/article/10.1007%2Fs11075-014-9843-y">link.springer.com</a></span></div></li>
+<li><span class="n">[6]</span><div><p>Jebril, I.H., Al-Seadi, S.R., Salimi, M., Pourmoslemi, A. (2013): Bounded Linear Operators in Random 2-Normed Linear Space, European Journal of Scientific Research, 108 (3): 460-468.</p><span class="links"><a href="https://www.researchgate.net/publication/259397929_Bounded_Linear_Operators_in_Random_2-Normed_Linear_Space">researchgate.net</a></span></div></li>
+<li><span class="n">[5]</span><div><p>Eslaminosratabadi, H., Salimi, M., Ibragimov, G., Amini, M. (2013): An evasion game model for duopoly competition, Pertanika J. Soc. Sci. &amp; Hum. 21 (3): 1083 – 1091.</p><span class="links"><a href="https://www.semanticscholar.org/paper/An-Evasion-Game-Model-for-Duopoly-Competition-Eslaminosratabadi-Salimi/5ca27f712aa5da58c5b609b33c85584ddd95f01c">semanticscholar.org</a></span></div></li>
+<li><span class="n">[4]</span><div><p>Ibragimov, G., Salimi, M., Amini, M. (2012): Evasion from many pursuers in simple motion differential game with integral constraints, European Journal of Operational Research, 218, 505–511.</p><span class="links"><a href="https://doi.org/10.1016/j.ejor.2011.11.026">doi:10.1016/j.ejor.2011.11.026</a><a href="http://www.sciencedirect.com/science/article/pii/S0377221711010356">sciencedirect.com</a></span></div></li>
+<li><span class="n">[3]</span><div><p>Salimi, M. (2011): Optimal strategies of players in linear differential games, Ph.D. Thesis, “Universiti Putra Malaysia”.</p><span class="links"><a href="http://psasir.upm.edu.my/id/eprint/26973/1/FS%202011%2081R.pdf">psasir.upm.edu.my</a></span></div></li>
+<li><span class="n">[2]</span><div><p>Ibragimov, G., Salimi, M. (2009): Pursuit-evasion differential game with many inertial players, Mathematical Problems in Engineering, vol. 2009, Article ID 653723, 15 pages.</p><span class="links"><a href="https://doi.org/10.1155/2009/653723">doi:10.1155/2009/653723</a><a href="https://onlinelibrary.wiley.com/doi/10.1155/2009/653723">onlinelibrary.wiley.com</a></span></div></li>
+<li><span class="n">[1]</span><div><p>Pourmoslemi, A., Salimi, M. (2009): Probabilistic n-normed spaces, D-n-compact sets and D-n-bounded sets, Chaos, Solitons and Fractals, 42, 2729–2734.</p><span class="links"><a href="https://doi.org/10.1016/j.chaos.2009.03.179">doi:10.1016/j.chaos.2009.03.179</a><a href="http://www.sciencedirect.com/science/article/pii/S0960077909003385">sciencedirect.com</a></span></div></li>
+</ol>
+</section>
+
+<section id="preprint-papers">
+<h2>Preprint Papers<span class="count">8</span></h2>
+<ol class="entries">
+<li><span class="n">[8]</span><div><p>Pourmoslemi, S., Rajabi, S., Ferrara, M., Salimi, M. (2021): A Fuzzy Method for Joint Resource Allocation and Stable Pairing in D2D Communications with Applications in COVID-19 Patient Information Management, preprint.</p><span class="links"><a href="https://assets.researchsquare.com/files/rs-728511/v1_covered.pdf?c=1631874712">assets.researchsquare.com</a></span></div></li>
+<li><span class="n">[7]</span><div><p>Salimi, M. (2020): Pursuit-Evasion Game with Hybrid System of Dynamics, preprint.</p><span class="links"><a href="https://arxiv.org/abs/2007.08136">arXiv:2007.08136</a></span></div></li>
+<li><span class="n">[6]</span><div><p>Ibragimov, G., Ferrara, M., Idham, A., Salimi, M. (2020): Pursuit Game for an Infinite System of First-Order Differential Equations with Negative Coefficients, preprint.</p><span class="links"><a href="https://arxiv.org/abs/2002.07416">arXiv:2002.07416</a></span></div></li>
+<li><span class="n">[5]</span><div><p>Ferrara, M., Salimi, M., Nik Long, N.M.A., Sharifi, S. (2018): An efficient multi-point iterative method with third-order convergence to compute the multiple roots of nonlinear equations, preprint.</p></div></li>
+<li><span class="n">[4]</span><div><p>Salimi, M., Nezami, B. (2018): Comparison of some iterative methods for finding simple root of nonlinear equations, preprint.</p></div></li>
+<li><span class="n">[3]</span><div><p>Sharifi, S., Ferrara, M., Nik Long, N.M.A., Salimi, M. (2015): Modified Potra-Ptak method to determine the multiple zeros of nonlinear equations, preprint.</p><span class="links"><a href="http://arxiv.org/abs/1510.00319">arXiv:1510.00319</a></span></div></li>
+<li><span class="n">[2]</span><div><p>Matthies, G., Salimi, M., Sharifi, S., Varona, J.L. (2015): An optimal class of eighth-order iterative methods based on Kung and Traub's method with its dynamics, preprint.</p><span class="links"><a href="http://arxiv.org/abs/1508.01748">arXiv:1508.01748</a></span></div></li>
+<li><span class="n">[1]</span><div><p>Idham, A., Ibragimov, G., Ferrara, M., Salimi, M., Monsi, M. (2015): Differential game of many pursuers with integral constraints on a convex set in the plane, preprint.</p><span class="links"><a href="http://arxiv.org/abs/1505.00054">arXiv:1505.00054</a></span></div></li>
+</ol>
+</section>
+
+<section id="conference-and-seminar-presentations">
+<h2>Conference and Seminar Presentations<span class="count">36</span></h2>
+<ol class="entries">
+<li><span class="n">[36]</span><div><p>Salimi, M. (2026): NEK-means: A Game-Theoretic Clustering Algorithm Based on Nash Equilibrium, Theoretical Foundations and Applied Problems of Modern Mathematics, Zahiriddin Muhammad Babur, Andijan State University, Ministry of Higher Education, Science and Innovation of the Republic of Uzbekistan, June 1, 2026.</p></div></li>
+<li><span class="n">[35]</span><div><p>Salimi, M. (2026): Sustainable AI for Cybersecurity through Game Theory, International Conference on Sustainable AI for Cyber Security, ICSAICS-2026, JIMS Greater Noida, India, April 8, 2026.</p></div></li>
+<li><span class="n">[34]</span><div><p>Salimi, M. (2025): Integrating Nash Equilibrium into K-means for Improved Clustering, Seminar at the Department of Mathematical Sciences, Faculty of Physical Sciences, Bayero University, Kano, Nigeria, August 19, 2025.</p></div></li>
+<li><span class="n">[33]</span><div><p>Salimi, M. (2025): Theory and Applications of Pursuit-Evasion Games, The 4th Latin American Conference in Complex Networks (LANET) in Punta del Este, Uruguay, July 28th to August 1st, 2025.</p><span class="links"><a href="https://lanet2025.uy/">lanet2025.uy</a></span></div></li>
+<li><span class="n">[32]</span><div><p>Salimi, M. (2025): Nash Equilibrium-based K-means Algorithm, Seminar at Instituto de Estadística (IESTA) of the Facultad de Ciencias Económicas y de Administración (FCEA) at University of the Republic, Montevideo, Uruguay, July 28, 2025.</p></div></li>
+<li><span class="n">[31]</span><div><p>Salimi, M. (2025): Strategic Pursuit in Constrained Spaces: Theory and Application, Special Talk at the Economic Dynamics Research Group (GIDE) at University of the Republic, Montevideo, Uruguay, July 24, 2025.</p></div></li>
+<li><span class="n">[30]</span><div><p>Salimi, M. (2024): Pursuit-Evasion Differential Games: From Theory to Real-World Applications, Special Talk at the School of Computer Science and Systems Sciences at Jawaharlal Nehru University and Faculty Development Program at JIMS, New Delhi, India, December 23, 2024.</p><span class="links"><a href="https://www.jnu.ac.in/sites/default/files/scss/events/seminar/seminar_Mehdi_KS.png">jnu.ac.in</a></span></div></li>
+<li><span class="n">[29]</span><div><p>Salimi, M. (2024): Decision-Making Strategies for Pursuers with Speed and Energy Constraints in a Pursuit-Evasion Differential Game, The Canadian Mathematical Society Winter Meeting, Kwantlen Polytechnic University, Richmond Campus, BC, Canada, November 29 - December 2, 2024.</p><span class="links"><a href="https://winter24.cms.math.ca/">winter24.cms.math.ca</a></span></div></li>
+<li><span class="n">[28]</span><div><p>Salimi, M. (2024): Introduction to Pursuit-Evasion Differential Games: Developing Winning Strategies for Pursuers under Geometric and Integral Constraints, Admissible Domain Identification, and Parallel Strategies, Seminar in Decisions LAB, University of Mediterranea of Reggio Calabria, Calabria, Italy, July 30, 2024.</p><span class="links"><a href="https://www.decisionslab.eu/">decisionslab.eu</a></span></div></li>
+<li><span class="n">[27]</span><div><p>Salimi, M. (2024): The Winning Pursuit-Evasion Strategies in Dynamic Systems, Q in Computational and Applied Mathematics (QCAM), Institute for Computational and Experimental Research in Mathematics (ICERM), Brown University, Providence, RI, USA, Jun 24 - 28, 2024.</p><span class="links"><a href="https://icerm.brown.edu/">icerm.brown.edu</a></span></div></li>
+<li><span class="n">[26]</span><div><p>Salimi, M. (2024): Optimal Pursuit Strategies: Navigating Pursuit-Evasion Dynamics. ApplMath2024, Organized by Accademia Peloritana dei Pericolanti, Università degli Studi di Messina, Sicily, Italy, June 17 -18, 2024.</p></div></li>
+<li><span class="n">[25]</span><div><p>Pourmoslemi, A., Nazari, T., Salimi, M. (2024): 2-Normed Groups: Unraveling Computational Properties of 2-Norms. 4th International Conference on Applied Mathematics, Computational Science and Systems Engineering (AMCSE), The London Mathematical Society, London, UK, April 29 - May 1, 2024.</p><span class="links"><a href="http://www.amcse.org">amcse.org</a></span></div></li>
+<li><span class="n">[24]</span><div><p>Salimi, M. (2023): The Pursuit-Evasion Games. Mathematics Department, Kwantlen Polytechnic University, Surrey, Canada, October 17, 2023, and Pursuit-Evasion Differential Games with Various Constraints: The Role of Fictitious Pursuers in Strategy Design. Mathematics Department, Kwantlen Polytechnic University, Surrey, Canada, March 21, 2025.</p></div></li>
+<li><span class="n">[23]</span><div><p>Salimi, M. (2023): The Strategies for Players to Win in Pursuit-Evasion Differential Games with Various Constraints. The Canadian Mathematical Society Summer Meeting, University of Ottawa, Ottawa, Canada, June 2 - 5, 2023.</p><span class="links"><a href="https://www.summer23.cms.math.ca/">summer23.cms.math.ca</a></span></div></li>
+<li><span class="n">[22]</span><div><p>Salimi, M. (2022): On game value for the pursuit-evasion differential games. The International Conference “Game Theory and Applications” GTA 2022, St. Petersburg University, St. Petersburg, Russia, June 28 - July 1, 2022.</p><span class="links"><a href="https://gta2022.spbu.ru/en/">gta2022.spbu.ru</a></span></div></li>
+<li><span class="n">[21]</span><div><p>Salimi, M. (2021): A Pursuit Evasion Game on the Plane, Science Atlantic Mathematics, Statistics, and Computer Science Conference, St. Francis Xavier University, Antigonish, NS, Canada, October 22-24, 2021. Book of Abstracts: P. 10.</p><span class="links"><a href="https://sa2021.dariendewolf.com/event/1/">sa2021.dariendewolf.com</a></span></div></li>
+<li><span class="n">[20]</span><div><p>Salimi, M. (2021): Pursuit of One Evader by a Group of Pursuers, A.M.A.S.E.S. XLV, DiGiES-UniRC, Reggio Calabria, Italy, September 15, 2021.</p><span class="links"><a href="https://www.amases.org/">amases.org</a></span></div></li>
+<li><span class="n">[19]</span><div><p>Pourmoslemi, A., Rajabi, S., Salimi, M. (2021): Selecting the Best Transmitter in Wireless Device-to-Device Communications Using a Fuzzy Decision-Making Method, Progress in Intelligent Decision Science. IDS 2020. Advances in Intelligent Systems and Computing, vol 1301, 509-520, Springer, Cham.</p><span class="links"><a href="https://doi.org/10.1007/978-3-030-66501-2_40">doi:10.1007/978-3-030-66501-2_40</a><a href="https://link.springer.com/chapter/10.1007/978-3-030-66501-2_40">link.springer.com</a></span></div></li>
+<li><span class="n">[18]</span><div><p>Salimi, M. (2020): Winning strategy for pursuers in pursuit-evasion differential games, GERAD Montreal, Canada, November 26, 2020.</p><span class="links"><a href="https://www.gerad.ca/en/events/1820">gerad.ca</a></span></div></li>
+<li><span class="n">[17]</span><div><p>Salimi, M. (2020): Pursuit Evasion Differential Games with Different Constraints, AIMS Lab Seminar, McMaster University, Canada, October 26, 2020.</p><span class="links"><a href="https://www.math.mcmaster.ca/news-events/events/g-1-39pp2db466vgidddsihks213hu_202010261530.html">math.mcmaster.ca</a></span></div></li>
+<li><span class="n">[16]</span><div><p>Salimi, M. (2020): How machine learning is helping in the fight against COVID-19 pandemic? Webinar: Recent developments of investigations on COVID19: Mathematical Approach and Predictions, Decisions_LAB and DiGiES at Università degli Studi Mediterranea di Reggio Calabria, Italy, May 14, 2020.</p></div></li>
+<li><span class="n">[15]</span><div><p>Salimi, M. (2020): Pursuit-Evasion Games. Discrete Math. Seminar, organized by the department of mathematics, Simon Fraser University, Burnaby, B.C., Canada, February 25, 2020.</p><span class="links"><a href="https://www.pims.math.ca/scientific-event/200204-sdmsms">pims.math.ca</a></span></div></li>
+<li><span class="n">[14]</span><div><p>Salimi, M. (2019): Pursuit-Evasion in a Plane. 71st Workshop: ADVANCES IN NONSMOOTH ANALYSIS AND OPTIMIZATION, Organized by the International Centre for Scientific Culture “E. Majorana”, School of Mathematics “G. Stampacchia”, Erice – Sicily, Italy, June 24–July 1, 2019. Book of Abstracts: P. 12-13.</p></div></li>
+<li><span class="n">[13]</span><div><p>Salimi, M. (2019): A multi-player pursuit-evasion differential game. APPLMATH2019, Organized by Sala dell’Accademia Peloritana dei Pericolanti - Palazzo del Rettorato, University of Messina, Sicily, Italy, June 18, 2019.</p></div></li>
+<li><span class="n">[12]</span><div><p>Salimi, M., Ferrara, M. (2019): Differential Game of Pursuit Evasion. International Conference on Elliptic and Parabolic Problems, Organized by the Institute of Mathematics, University of Zurich, Gaeta, Italy, May 20–24, 2019. Abstracts: short communications, P. 238.</p></div></li>
+<li><span class="n">[11]</span><div><p>Ferrara, M., Salimi, M. (2018): Linear Discrete Game and Differential Game of Pursuits. ICDEA 2018, 24th International Conference on Difference Equations and Applications, Technische Universität Dresden, Dresden, Germany, May 2018.</p></div></li>
+<li><span class="n">[10]</span><div><p>Nik Long, N.M.A., Salimi, M., Sharifi, S., Ferrara, M. (2016): Developing a new family of Newton-Secant method with memory based on a weight function. International Conference and Workshop on Mathematical Analysis, Langkawi, Malaysia, August 2016.</p></div></li>
+<li><span class="n">[9]</span><div><p>Salimi, M. (2016): An infinite dimensional pursuit-evasion differential game with finite number of players. Oberseminar Analysis, organized by the Center for Dynamics, department of mathematics, Technische Universität Dresden, Dresden, Germany, January 15, 2016.</p></div></li>
+<li><span class="n">[8]</span><div><p>Salimi, M., (2015): Pursuit problem with countable and evasion problem with finite number of pursuers. Invited Speaker, Conference: Mathematical Analysis; Modelling and Applications, Università degli Studi Mediterranea di Reggio Calabria, Italy, June 2015.</p></div></li>
+<li><span class="n">[7]</span><div><p>Salimi, M., (2015): Game Theory – On Pursuit-Evasion Differential Games. Invited Speaker, Workshop: Advances in Game Theory, Reggio Calabria, Italy, May 2015.</p></div></li>
+<li><span class="n">[6]</span><div><p>Salimi, M., Ibragimov, G. (2013): Pursuit-evasion differential games with many players and integral constraints. Proceedings of the Seventh International Conference on Game Theory and Management at Graduate School of Management, St. Petersburg University, St. Petersburg, Russia, June 2013, 200-202.</p></div></li>
+<li><span class="n">[5]</span><div><p>Salimi, M., Lotfi, T. (2012): Fuzzy Collocation method for solving Fredholm integral equations of the second kind. Proceedings of the World Academy of Science, Engineering and Technology Conference at Venice, Italy, April 2012, 688-693.</p></div></li>
+<li><span class="n">[4]</span><div><p>Salimi, M., Ibragimov, G., Fudziah, I., Suleiman, M. (2010): A differential game with state constraint. Proceedings of the Fundamental Science Congress at Kuala Lumpur, Malaysia, May 2010, 104-105.</p></div></li>
+<li><span class="n">[3]</span><div><p>Salimi, M., Pourmoslemi, A., Fudziah, I. (2009): Some results in Probabilistic n-Banach Spaces. Prosiding Simposium Kebangsaan Sains Matematik Ke-17, Melaka, Malaysia, Disember 2009, 884-888.</p></div></li>
+<li><span class="n">[2]</span><div><p>Salimi, M., Pourmoslemi, A. (2007): On probabilistic n-normed spaces. Proceedings of the 38-th Annual Iranian Mathematics Conference at Zanjan, Iran, September 2007, 246-248.</p></div></li>
+<li><span class="n">[1]</span><div><p>Pourmoslemi, A., Salimi, M. (2007): D-bounded sets in generalized probabilistic 2-normed spaces. Proceedings of the 16-th Seminar on Math. Anal. Appl. at Mashhad, Iran, February 2007, 113-115.</p></div></li>
+</ol>
+</section>
+
+<section id="conference-participation">
+<h2>Conference Participation<span class="count">9</span></h2>
+<ol class="entries">
+<li><span class="n">[9]</span><div><p>MATRIX-RIMS Tandem Workshop: Geometric Flows and Related Phenomena, September 14-18, 2026, MATRIX Research Institute, Creswick Campus of the University of Melbourne, VC, Australia.</p></div></li>
+<li><span class="n">[8]</span><div><p>Q in Computational and Applied Mathematics (QCAM)-II, The University of British Columbia, Okanagan, Kelowna, British Columbia, Canada, May 17 - 22, 2026.</p></div></li>
+<li><span class="n">[7]</span><div><p>Changing the Culture Conference, May 15, 2026, Pacific Institute for the Mathematical Sciences, SFU-Vancouver at Harbour Centre, BC, Canada.</p></div></li>
+<li><span class="n">[6]</span><div><p>Changing the Culture Conference, May 16, 2025, Pacific Institute for the Mathematical Sciences, SFU-Vancouver at Harbour Centre, BC, Canada.</p></div></li>
+<li><span class="n">[5]</span><div><p>The Third Annual Antiracism Symposium, March 21, 2025, Kwantlen Polytechnic University, Surrey, BC, Canada.</p></div></li>
+<li><span class="n">[4]</span><div><p>Changing the Culture Conference, May 17, 2024, Pacific Institute for the Mathematical Sciences, SFU-Vancouver at Harbour Centre, BC, Canada.</p></div></li>
+<li><span class="n">[3]</span><div><p>Sharing the Math – Indigenizing the Delivery, May 16, 2024, Douglas College, BC, Canada.</p></div></li>
+<li><span class="n">[2]</span><div><p>Wiley’s Wicked Summer Camp for Online Teaching, July 7 – 9, 2020, Canada.</p></div></li>
+<li><span class="n">[1]</span><div><p>The 19th Annual SAET (Society for the Advancement of Economic Theory) Conference, June 30 – July 6, 2019, Ischia, Italy.</p></div></li>
+</ol>
+</section>
+
+<section id="round-table-talk">
+<h2>Round Table Talk</h2>
+<ul class="plain">
+<li><p>Salimi, M. (2019): Machine learning and applications: Can machines really replace humans? July 13, 2019, DiGiES, UniRC, Italy.</p></li>
+</ul>
+</section>
+
+<section id="academic-services">
+<h2>Academic Services</h2>
+<ul class="plain">
+<li><p>Editorial Board Member, Mathematical Methods of Operations Research, 2021–present</p><span class="links"><a href="https://www.springer.com/journal/186">springer.com</a></span></li>
+<li><p>Editorial Board Member, Annals of Operations Research, 2024–present</p><span class="links"><a href="https://link.springer.com/journal/10479">link.springer.com</a></span></li>
+<li><p>Editorial Board Member, Journal of Optimization Theory and Applications, 2024–present</p><span class="links"><a href="https://link.springer.com/journal/10957">link.springer.com</a></span></li>
+<li><p>Editorial Board Member, Soft Computing, 2021–present</p><span class="links"><a href="https://www.springer.com/journal/500">springer.com</a></span></li>
+<li><p>Editorial Board Member, Dynamic Games and Applications, 2022–present</p><span class="links"><a href="https://www.springer.com/journal/13235">springer.com</a></span></li>
+<li><p>Editorial Board Member, Sustainable Computing: Informatics and Systems, 2022–present</p><span class="links"><a href="https://www.sciencedirect.com/journal/sustainable-computing-informatics-and-systems">sciencedirect.com</a></span></li>
+<li><p>Editorial Board Member, Results in Control and Optimization, 2023–2026</p><span class="links"><a href="https://www.sciencedirect.com/journal/results-in-control-and-optimization">sciencedirect.com</a></span></li>
+<li><p>Editorial Board Member, Engineering Science and Technology, an International Journal, 2024–present</p><span class="links"><a href="https://www.sciencedirect.com/journal/engineering-science-and-technology-an-international-journal">sciencedirect.com</a></span></li>
+<li><p>Editorial Board Member: Dynamics, Foundations; Section Board Member: Mathematics, Foundations; Topical Advisory Panel Member: Symmetry</p><span class="links"><a href="https://www.mdpi.com/">mdpi.com</a></span></li>
+<li><p>Special Issue Editor, Sustainable Computing: Informatics and Systems: "Data Science for Stability Analysis, Control, and Situational Awareness of the Power Systems with High-Penetration of Renewable Energy"</p><span class="links"><a href="https://www.sciencedirect.com/journal/sustainable-computing-informatics-and-systems/about/call-for-papers#special-issue-on-data-science-for-stability-analysis-control-and-situational-awareness-of-the-power-systems-with-high-penetration-of-renewable-energy-special-issue-data-science-psre">sciencedirect.com</a></span></li>
+<li><p>Special Issue Editor, Symmetry Journal: " Symmetry in Optimized Machine Learning Algorithms for Modeling Dynamical Systems"</p><span class="links"><a href="https://www.mdpi.com/journal/symmetry/special_issues/I1T36OZQK6">mdpi.com</a></span></li>
+<li><p>Special Issue Editor, Symmetry Journal: "Optimized Machine Learning Algorithms for Modeling Dynamical Systems"</p><span class="links"><a href="https://www.mdpi.com/journal/symmetry/special_issues/modeling_dynamical_systems">mdpi.com</a></span></li>
+<li><p>Reviewer of journals: Journal of Optimization Theory and Applications, Annals of Operations Research, ISA Transactions, IEEE Transactions on Cybernetics, Scientific Reports, Information Processing &amp; Management, Neurocomputing, Soft Computing, Applied Intelligence, Computers and Electrical Engineering, Dynamic Games and Applications, Journal of Computational and Applied Mathematics, International Journal of Computer Mathematics, Mathematical Problems in Engineering, Advances in Mechanical Engineering, Mathematics, Mathematical Review, Computational and Applied Mathematics, zbMATH, Algorithms, Symmetry, Entropy, Sustainability, Robotics and Autonomous Systems, Since 2014</p></li>
+<li><p>Member of the Faculty of Science Council, Kwantlen Polytechnic University, Canada, September 2026 – Present</p></li>
+<li><p>Mathematics Assistance Centre Coordinator, Kwantlen Polytechnic University, Canada, September 2026 – Present</p></li>
+<li><p>Member of the Search Committee for Stay the Course Retention Initiative, Kwantlen Polytechnic University, Canada, June 2026</p></li>
+<li><p>Co-chair of the Scientific Committee, Theoretical Foundations and Applied Problems of Modern Mathematics Conference, Zahiriddin Muhammad Babur, Andijan State University, Ministry of Higher Education, Science and Innovation of the Republic of Uzbekistan, June 1, 2026</p></li>
+<li><p>External Examiner for Promotion (Associate Professor to Full Professor), King Abdulaziz University, Saudi Arabia, May 2026</p></li>
+<li><p>Member of the Scientific Committees, 2025 International Conference on Smart City and Optoelectronic Technology, December 12-14, 2025 |Wuhan, China</p></li>
+<li><p>Member of the Search Committee for Associate Dean of Science, Kwantlen Polytechnic University, Canada, November 2025</p></li>
+<li><p>Member of the Alumni Awards adjudication committee, Kwantlen Polytechnic University, Canada, 2025</p></li>
+<li><p>Organizer of the Scientific Session Mathematics in Business Modeling, Optimization, Risk, and Decision Making, The 2024 CMS Winter Meeting, November 29 - December 2, 2024 | Kwantlen Polytechnic University, Richmond Campus, BC, Canada</p></li>
+<li><p>External Examiner –Ph.D. Thesis, Department of Mathematics, Maharaja Ranjit Singh Punjab Technical University, Bathinda, India, January 2026</p></li>
+<li><p>External Examiner –Two Ph.D. Thesis, Department of Mathematics and Computing, Dr. B. R. Ambedkar National Institute of Technology, Jalandhar, Punjab, India, September 2024 and March 2025</p></li>
+<li><p>Member of the Science Nominating Governance Committee at the Faculty of Science, KPU, Canada, 2024 – present</p></li>
+<li><p>Member of the Curriculum Committee of the Mathematics Department at Faculty of Science, KPU, Canada, 2024 – present, and Vice Chair of the Committee, October 2026 – present</p></li>
+<li><p>Member of the Research Committee at the Faculty of Science, KPU, Canada, 2024 – present</p></li>
+<li><p>Member of the Associate Dean of Science Search Committee, KPU, Canada, 2025</p></li>
+<li><p>Member of the Human Rights Committee at the Canadian Mathematical Society, 1/1/2023 to 12/31/2028</p></li>
+<li><p>Member of the Scientific Committees, International Conference on Dynamic Games, Optimal Guidance and Applications in Autonomous Systems, April 22-24, 2026 | University of Hawai'i at Manoa, Honolulu, The U.S.A.</p></li>
+<li><p>Member of the Scientific Committees and Organizers, The World Summit and Expo on Fluid Mechanics (WSEFM-2025), Mar. 24-26, 2025| Paris, France</p></li>
+<li><p>Member of the Scientific Committees, The 6th International Conference on Medical Imaging and Computer-Aided Diagnosis (MICAD 2025), Nov. 19-21, 2025| London, UK</p></li>
+<li><p>Member of the Scientific Committees, The 5th International Conference on Medical Image and Computer-Aided Diagnosis (MICAD2024), Nov. 19-21, 2024| The University of Manchester, United Kingdom</p></li>
+<li><p>Organizer of the Scientific Session Pursuit-Evasion Games, The 2023 CMS Summer Meeting, June 2-5, 2023| University of Ottawa, Canada</p></li>
+<li><p>Member of the Scientific Committees, The 4th International Conference on Medical Image and Computer-Aided Diagnosis (MICAD2023), Dec. 9-10, 2023| Cambridge, United Kingdom</p></li>
+<li><p>Member of the Scientific Committees, The 3rd International Conference on Medical Image and Computer-Aided Diagnosis (MICAD2022), Nov. 20-21, 2022| University of Leicester, United Kingdom</p></li>
+<li><p>Member of the Data Science Working Group, Research Ethics Committee, and the Communication Committee at the Department of Mathematics and Statistics, St. Francis Xavier University, Canada, 2022</p></li>
+<li><p>External Examiner – Two Ph.D. Thesis, Di.Gi.ES, Università degli Studi Mediterranea di Reggio Calabria, Italy, 2021</p></li>
+<li><p>Member of the Scientific Committees, The 9th International Conference on Research and Education in Mathematics (ICREM9), August 2-6, 2021, Langkawi, Malaysia</p></li>
+<li><p>Member of International Scientific Committees, 3rd International Conference on Modeling, Simulation and Optimization Technologies and Applications (MSOTA2020), November 15-16, 2020, Xiamen, China</p></li>
+<li><p>Member of Scientific Committee, 21st Seminar of Mathematical Analysis and its Applications, 26-27 November 2014, Hamedan, Iran</p></li>
+</ul>
+</section>
+
+<section id="professional-certificates">
+<h2>Professional Certificates</h2>
+<ul class="plain">
+<li><p>IBM Data Science Professional Certificate</p></li>
+<li><p>Applied Data Science Capstone - Certificate and IBM Digital Credential</p></li>
+<li><p>Machine Learning with Python - Certificate and IBM Digital Credential</p></li>
+<li><p>Data Visualization with Python- Certificate and IBM Digital Credential</p></li>
+<li><p>Data Analysis with Python- Certificate and IBM Digital Credential</p></li>
+<li><p>Databases and SQL for Data Science- Certificate and IBM Digital Credential</p></li>
+<li><p>Python for Applied Data Science- Certificate and IBM Digital Credential</p></li>
+<li><p>Data Science Methodology- Certificate and IBM Digital Credential</p></li>
+<li><p>Open Source Tools for Data Science- Certificate and IBM Digital Credential</p></li>
+<li><p>Data Science Orientation- Certificate and IBM Digital Credential</p></li>
+</ul>
+</section>
+</main>
+
+<footer>
+<div class="wrap">Mehdi Salimi · Last updated October 2026</div>
+</footer>
+
+</body>
+</html>
